@@ -136,7 +136,7 @@ class ClassifyComparePlugin:
 
 
         for i in range(len(other_labels)):
-           thresholds, matthews, metrics = find_optimal_threshold(scores_other, other_labels[i], 'label', reverse_sign=reverse_sign[i])
+           thresholds, matthews, metrics = find_optimal_threshold(scores_other, other_labels[i], 'Label', reverse_sign=reverse_sign[i])
            all_results.append([other_labels[i]]+metrics)
            all_thresholds.append([other_labels[i]]+thresholds)
            all_matthews.append([other_labels[i]]+matthews)

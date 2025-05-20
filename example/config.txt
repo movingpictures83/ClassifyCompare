@@ -1,0 +1,2 @@
+Prefix plugins/ClassifyCompare/example/
+Plugin ClassifyCompare inputfile parameters.txt outputfile classification_masif_test.csv
